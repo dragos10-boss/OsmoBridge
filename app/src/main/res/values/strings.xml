@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">OsmoBridge</string>
+    <string name="service_name">OsmoBridge – gimbal wheel</string>
+    <string name="service_desc">Takes over the zoom wheel and buttons of the Osmo Mobile 7P gimbal while the Honor camera is open: turning the wheel zooms smoothly, pressing it jumps to the next zoom step, and a double press on the record button takes a photo while filming.</string>
+    <string name="smooth">Smooth zoom when turning</string>
+    <string name="smooth_sub">Off: the wheel works as it does without the app.</string>
+    <string name="speed">Zoom speed</string>
+    <string name="speed_sub">Higher: more zoom for the same turn.</string>
+    <string name="delay">Start delay</string>
+    <string name="delay_low">Below 0.30 s, pressing the wheel may nudge the zoom.</string>
+    <string name="delay_sub">How long you turn before the zoom starts.</string>
+    <string name="turn_head">When you turn the wheel</string>
+    <string name="steps">Jump between zoom steps</string>
+    <string name="steps_sub">One press: next step. Two: previous step.</string>
+    <string name="press_head">When you press the wheel</string>
+    <string name="rec_one">One press</string>
+    <string name="rec_one_sub">Starts or stops recording.</string>
+    <string name="rec_two">Two presses, while recording</string>
+    <string name="rec_two_sub">Takes a photo and keeps recording.</string>
+    <string name="rec_head">Record button</string>
+    <string name="mimo">Force stop DJI Mimo</string>
+    <string name="mimo_sub">If it keeps running, it holds on to the gimbal. Settings > Apps > DJI Mimo > Force stop.</string>
+    <string name="unlock">Unlock the phone before opening the camera</string>
+    <string name="unlock_sub">On the lock screen, the system is quicker to close OsmoBridge when memory runs low.</string>
+    <string name="help_head">If something does not work</string>
+    <string name="st_off">The service is off</string>
+    <string name="st_wait">Waiting for the gimbal</string>
+    <string name="st_ok">Ready to film</string>
+    <string name="st_off_sub">Turn on “OsmoBridge – gimbal wheel” in the accessibility settings.</string>
+    <string name="st_wait_sub">Turn the gimbal on. OsmoBridge starts by itself when it connects.</string>
+    <string name="st_ok_sub">The gimbal is connected.</string>
+    <string name="open_acc">Open accessibility</string>
+    <string name="open_bt">Open Bluetooth</string>
+    <string name="open_cam">Open camera</string>
+    <string name="shield">Protection against closing is off</string>
+    <string name="shield_sub">Allow display over other apps, so the system does not close OsmoBridge when the camera starts.</string>
+    <string name="shield_btn">Open the permission</string>
+    <string name="less">%s: less</string>
+    <string name="more">%s: more</string>
+    <string name="notif_channel">OsmoBridge active</string>
+    <string name="notif_title">OsmoBridge is active</string>
+    <string name="notif_text">The gimbal wheel zooms smoothly in the Honor camera</string>
+    <string name="scale_desc">Zoom steps: 0.5, 1, 2, 3.7, 7.4, 10 and 14.8</string>
+</resources>

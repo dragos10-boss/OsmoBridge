@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_name">OsmoBridge – rotița gimbalului</string>
+    <string name="service_desc">Preia rotița de zoom a gimbalului Osmo Mobile 7P când camera Honor e deschisă: rotirea face zoom lin, apăsarea sare la treapta următoare, iar dublul clic pe filmare face o poză.</string>
+    <string name="smooth">Zoom lin la rotire</string>
+    <string name="smooth_sub">Oprit: rotița merge ca fără aplicație.</string>
+    <string name="speed">Viteza zoomului</string>
+    <string name="speed_sub">Mai mare: mai mult zoom la aceeași rotire.</string>
+    <string name="delay">Prag de pornire</string>
+    <string name="delay_low">Sub 0,30 s, apăsarea rotiței poate mișca puțin zoomul.</string>
+    <string name="delay_sub">Cât rotești până pornește zoomul.</string>
+    <string name="turn_head">Când rotești rotița</string>
+    <string name="steps">Sari între trepte</string>
+    <string name="steps_sub">O apăsare: treapta următoare. Două: cea dinainte.</string>
+    <string name="press_head">Când apeși rotița</string>
+    <string name="rec_one">O apăsare</string>
+    <string name="rec_one_sub">Pornește sau oprește filmarea.</string>
+    <string name="rec_two">Două apăsări, în timpul filmării</string>
+    <string name="rec_two_sub">Face o poză, iar filmarea continuă.</string>
+    <string name="rec_head">Butonul de filmare</string>
+    <string name="mimo">Închide de tot DJI Mimo</string>
+    <string name="mimo_sub">Dacă rămâne pornit, ține el gimbalul. Setări > Aplicații > DJI Mimo > Opriți forțat.</string>
+    <string name="unlock">Deblochează telefonul înainte de cameră</string>
+    <string name="unlock_sub">Pe ecranul blocat, sistemul poate închide mai ușor OsmoBridge când are puțină memorie.</string>
+    <string name="help_head">Dacă ceva nu merge</string>
+    <string name="st_off">Serviciul e oprit</string>
+    <string name="st_wait">Aștept gimbalul</string>
+    <string name="st_ok">Gata de filmat</string>
+    <string name="st_off_sub">Pornește „OsmoBridge – rotița gimbalului” din setările de accesibilitate.</string>
+    <string name="st_wait_sub">Pornește gimbalul. OsmoBridge pornește singur când se conectează.</string>
+    <string name="st_ok_sub">Gimbalul e conectat.</string>
+    <string name="open_acc">Deschide accesibilitatea</string>
+    <string name="open_bt">Deschide Bluetooth</string>
+    <string name="open_cam">Deschide camera</string>
+    <string name="shield">Protecția la închidere e oprită</string>
+    <string name="shield_sub">Permite afișarea peste alte aplicații, ca sistemul să nu închidă OsmoBridge când pornește camera.</string>
+    <string name="shield_btn">Deschide permisiunea</string>
+    <string name="less">%s: mai puțin</string>
+    <string name="more">%s: mai mult</string>
+    <string name="notif_channel">OsmoBridge activ</string>
+    <string name="notif_title">OsmoBridge e activ</string>
+    <string name="notif_text">Rotița gimbalului face zoom lin în camera Honor</string>
+    <string name="scale_desc">Trepte de zoom: 0,5, 1, 2, 3,7, 7,4, 10 și 14,8</string>
+</resources>
